@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A collection of eight machine learning algorithm blogs.">
+  <title>Machine Learning Blog Collection</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #202638;
+      background: #f5f7fb;
+      line-height: 1.6;
+    }
+    .topbar {
+      background: #172b4d;
+      color: #fff;
+      padding: 13px 7%;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: .3px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #243f70, #4268a8);
+      color: white;
+      text-align: center;
+      padding: 58px 20px 54px;
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(30px, 5vw, 43px);
+      line-height: 1.2;
+    }
+    .hero p {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 16px;
+      color: #e8eef9;
+    }
+    main {
+      width: min(1080px, 90%);
+      margin: 42px auto 55px;
+    }
+    .section-heading { margin-bottom: 24px; }
+    .section-heading h2 {
+      color: #1d3154;
+      font-size: 25px;
+      margin: 0 0 5px;
+    }
+    .section-heading p { color: #687386; margin: 0; }
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .blog-card {
+      background: #fff;
+      border: 1px solid #e2e7ef;
+      border-radius: 12px;
+      padding: 23px 24px;
+      box-shadow: 0 4px 14px rgba(28, 48, 82, .055);
+      display: flex;
+      flex-direction: column;
+      min-height: 205px;
+    }
+    .blog-number {
+      color: #5476b5;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+    }
+    .blog-card h3 {
+      color: #20385f;
+      font-size: 20px;
+      margin: 9px 0 7px;
+    }
+    .blog-card p {
+      color: #667184;
+      font-size: 14px;
+      margin: 0 0 19px;
+      flex: 1;
+    }
+    .blog-card a {
+      color: #315b9b;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      align-self: flex-start;
+      border-bottom: 1px solid transparent;
+    }
+    .blog-card a:hover {
+      color: #1d3f78;
+      border-bottom-color: currentColor;
+    }
+    footer {
+      background: #172b4d;
+      color: #dce5f3;
+      text-align: center;
+      padding: 22px 15px;
+      font-size: 13px;
+    }
+    @media (max-width: 650px) {
+      .blog-grid { grid-template-columns: 1fr; }
+      .hero { padding: 45px 18px; }
+      main { width: min(92%, 520px); margin-top: 32px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Machine Learning Project</div>
+
+  <header class="hero">
+    <h1>Machine Learning Blog Collection</h1>
+    <p>Exploring eight important Machine Learning algorithms, their concepts, working principles, applications and examples.</p>
+  </header>
+
+  <main>
+    <div class="section-heading">
+      <h2>Explore the Blogs</h2>
+      <p>Select an algorithm below to explore its detailed blog.</p>
+    </div>
+
+    <section class="blog-grid" aria-label="Machine learning blogs">
+      <article class="blog-card">
+        <span class="blog-number">BLOG 01</span>
+        <h3>Linear Regression</h3>
+        <p>Understand how linear regression models relationships between variables and predicts continuous values.</p>
+        <a href="https://github.com/Sanika193/linear-regression-blog" target="_blank" rel="noopener noreferrer">Read Blog →</a>
+      </article>
+
+      <article class="blog-card">
+        <span class="blog-number">BLOG 02</span>
+        <h3>Logistic Regression</h3>
+        <p>Explore a classification algorithm used to predict outcomes and estimate probabilities.</p>
+        <a href="https://github.com/Sanika193/logistic-regression-blog" target="_blank" rel="noopener noreferrer">Read Blog →</a>
+      </article>
+
+      <article class="blog-card">
+        <span class="blog-number">BLOG 03</span>
+        <h3>Decision Tree</h3>
+        <p>Learn how decision trees use rules and branches to make predictions and decisions.</p>
+        <a href="https://github.com/Sanika193/decision-tree-blog" target="_blank" rel="noopener noreferrer">Read Blog →</a>
+      </article>
+
+      <article class="blog-card">
+        <span class="blog-number">BLOG 04</span>
+        <h3>K-Means Clustering</h3>
+        <p>Discover how K-Means groups similar data points into clusters using their characteristics.</p>
+        <a href="https://github.com/Sanika193/k-means-clustering-blog" target="_blank" rel="noopener noreferrer">Read Blog →</a>
+      </article>
+
+      <article class="blog-card">
+        <span class="blog-number">BLOG 05</span>
+        <h3>K-Nearest Neighbors (KNN)</h3>
+        <p>Understand how KNN uses nearby data points to classify or predict new observations.</p>
+        <a href="https://github.com/Sanika193/knn-blog" target="_blank" rel="noopener noreferrer">Read Blog →</a>
+      </article>
+
+      <article class="blog-card">
+        <span class="blog-number">BLOG 06</span>
+        <h3>Hierarchical Clustering</h3>
+        <p>Explore how hierarchical clustering builds groups of data through a tree-like structure.</p>
+        <a href="https://github.com/Sanika193/hierarchical-clustering-blog" target="_blank" rel="noopener noreferrer">Read Blog →</a>
+      </article>
+
+      <article class="blog-card">
+        <span class="blog-number">BLOG 07</span>
+        <h3>Association Rule Learning</h3>
+        <p>Learn how association rules identify relationships and patterns between items in datasets.</p>
+        <a href="https://github.com/Sanika193/association-rule-learning-blog" target="_blank" rel="noopener noreferrer">Read Blog →</a>
+      </article>
+
+      <article class="blog-card">
+        <span class="blog-number">BLOG 08</span>
+        <h3>Principal Component Analysis (PCA)</h3>
+        <p>Discover how PCA reduces data dimensions while retaining important information.</p>
+        <a href="https://github.com/Sanika193/pca-blog" target="_blank" rel="noopener noreferrer">Read Blog →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>Machine Learning Blog Collection | 2026</footer>
+</body>
+</html>
